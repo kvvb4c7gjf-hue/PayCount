@@ -1,0 +1,223 @@
+# PayCount Terms of Service
+
+Effective Date: December 23, 2026
+
+Application: PayCount
+
+## 1. Introduction and Purpose
+
+Welcome to PayCount ("the App", "we", "our", or "us").
+
+PayCount is a personal expense-tracking application designed to help you record, organize, monitor, and review your daily expenses. You can enter expenses manually or track them automatically through supported Apple Pay functionality.
+
+PayCount helps you maintain an overview of your spending and understand your spending patterns. It is intended solely as a personal expense-tracking tool.
+
+By downloading, accessing, or using PayCount, you agree to these Terms. If you do not agree, please do not use the App.
+
+## 2. What PayCount Does NOT Do
+
+Important: PayCount is not a financial service or advisor. It does not:
+• Provide financial, investment, banking, tax, accounting, or legal advice.
+• Make financial decisions on your behalf.
+• Provide personalized financial recommendations or savings strategies.
+• Facilitate payments or money transfers.
+• Hold, manage, or guarantee financial outcomes.
+
+You are responsible for your own financial decisions. Any information or statistics in PayCount are for personal organization only—not professional financial advice.
+
+## 3. Your Data and Privacy
+
+Your PayCount data stays on your device.
+
+All your expense records and app settings are stored locally on your device. We do not upload, store, or access your data on our servers.
+
+We do not sell, rent, or share your personal expense information with anyone.
+
+You are responsible for maintaining your device's security and protecting access to your data. If you export data or use device backup services, those services handle your data under their own terms.
+
+For complete information about how we handle data, please see our Privacy Policy.
+
+## 4. Apple Pay and Automatic Tracking
+
+PayCount can track supported transactions automatically through Apple Pay using Apple Shortcuts.
+
+The availability and accuracy of automatic tracking depend on:
+• Apple's services and technologies.
+• Your device and iOS version.
+• Your Shortcuts configuration.
+
+PayCount is not affiliated with Apple Inc. Apple Pay and Apple services are governed by Apple's own terms and privacy policies.
+
+PayCount does not guarantee perfect accuracy. You should review your expense records and correct any missing, duplicated, or inaccurate information.
+
+## 5. Data Accuracy
+
+PayCount is provided as a helpful organizational tool, but we do not guarantee perfect accuracy.
+
+Information displayed may be incomplete or outdated due to:
+• Manual entry mistakes.
+• Technical limitations.
+• Unsupported transactions.
+• Device or OS changes.
+
+You should independently verify your records when accuracy matters. PayCount should not be your only source of financial or business records.
+
+## 6. How You Can Use PayCount
+
+By using PayCount, you agree to:
+• Use it only for lawful purposes.
+• Provide accurate information when entering expenses.
+• Keep your device secure.
+• Not attempt to reverse engineer, modify, or interfere with the app.
+• Not use it in ways that damage functionality or affect other users.
+
+You are responsible for the information you enter and maintain in the App.
+
+## 7. Intellectual Property
+
+PayCount, including its name, design, software, and content, is protected by intellectual property laws.
+
+You are granted a personal, non-exclusive license to use PayCount for personal purposes, subject to these Terms.
+
+You may not copy, distribute, modify, or commercially exploit any part of the App without permission, except where allowed by law.
+
+## 8. Changes to PayCount
+
+We reserve the right to modify, update, suspend, or discontinue PayCount at any time. This includes adding features, removing features, changing the design, or fixing bugs.
+
+We do not guarantee uninterrupted availability or error-free operation.
+
+## 9. What We Do Not Guarantee
+
+PayCount is provided as-is. We do not guarantee:
+• Uninterrupted availability or error-free operation.
+• Perfect accuracy of recorded or tracked expenses.
+• Compatibility with every device or future iOS versions.
+• That automatic tracking will work perfectly.
+
+Nothing in these Terms removes consumer rights that cannot legally be removed under your local laws.
+
+## 10. Limits on Our Responsibility
+
+We are not liable for indirect, special, or consequential damages from using or not using PayCount. This includes:
+• Loss of expense records.
+• Incorrect or missing transaction information.
+• Financial decisions you make based on the App.
+• Device failures or technical issues.
+• Unauthorized access to your device.
+
+PayCount is a personal tool—you are responsible for your own financial records and decisions.
+
+Nothing in these Terms removes liability that cannot legally be removed under your local laws.
+
+## 11. How to Stop Using PayCount
+
+You can stop using PayCount at any time by uninstalling it from your device.
+
+We may restrict access to PayCount if these Terms are violated or if operation is no longer feasible.
+
+Uninstalling may result in loss of locally stored data, depending on your device settings.
+
+## 12. Third-Party Services
+
+PayCount uses third-party technologies like Apple Pay and Apple Shortcuts. These services are governed by their own terms and policies.
+
+We are not responsible for their availability, functionality, or policies.
+
+## 13. Updates to These Terms
+
+We may update these Terms to reflect changes in PayCount, applicable laws, or our practices.
+
+Updated Terms will be published with a new effective date.
+
+Your continued use of PayCount after updates means you accept the new Terms.
+
+## 14. Governing Law
+
+These Terms are governed by the laws of Lithuania, while respecting mandatory consumer protection laws in your country.
+
+If any part of these Terms is invalid, the rest remains in effect.
+
+## 15. Contact Us
+
+If you have questions about these Terms or PayCount, please contact us:
+
+Application: PayCount
+Developer: PitApp
+Email: PitAppDev@proton.me
+
+## 16. PIN Security and App Access
+
+PayCount offers optional PIN code protection to restrict access to the application.
+
+If you enable PIN protection:
+• Your PIN code is stored locally on your device using secure local storage mechanisms.
+• You are responsible for remembering and protecting your PIN code.
+• PayCount cannot recover or reset a forgotten PIN code without uninstalling and reinstalling the application.
+• Your expense data remains inaccessible if you forget your PIN.
+
+PIN protection adds an additional layer of security for your locally stored expense information.
+
+The strength and security of PIN protection depend on your device's security features and your protection of the PIN code.
+
+## 17. Data Export and Backup
+
+PayCount allows users to export their expense data in supported formats for backup or use with other applications.
+
+When you export your data:
+• The exported file contains your personal expense information and is handled according to the recipient service's terms and privacy policies.
+• PayCount is not responsible for the security or handling of exported data by third-party services.
+• You remain responsible for the security of exported files and backups.
+• PayCount does not guarantee compatibility between exported data and third-party applications.
+
+If you use device backup services (such as iCloud Backup), exported or backed-up PayCount data is handled according to those services' terms and privacy policies.
+
+You are responsible for managing and securing your backups.
+
+## 18. Device Compatibility and Requirements
+
+PayCount requires iOS 17 or later to function.
+
+Automatic expense tracking through Apple Shortcuts requires:
+• iOS 17 or later.
+• An iPhone with Apple Pay support.
+• Configured Apple Shortcuts automations.
+
+PayCount is designed for iPhone and iPad but may function on other supported iOS devices.
+
+We do not guarantee compatibility with all device models or future iOS versions.
+
+PayCount's functionality may be affected by:
+• Your device model and storage capacity.
+• Your operating system version and updates.
+• Your device settings and enabled services.
+• Your network connectivity (for some features).
+
+You are responsible for ensuring your device meets the minimum requirements before downloading or using PayCount.
+
+## 19. Offline Functionality
+
+PayCount is designed to function fully offline without requiring an internet connection for core expense-tracking features.
+
+All core functionality—including recording expenses, organizing transactions, and reviewing spending history—works without internet access.
+
+PayCount does not require a constant internet connection or online account to operate.
+
+Automatic expense tracking through Apple Shortcuts may require internet connectivity depending on your Shortcuts configuration and Apple Pay settings.
+
+App updates and feature enhancements require internet access to download, but previously installed versions will continue to function offline.
+
+## 20. Data Retention Upon Uninstall
+
+Your expense data is stored locally on your device and is not automatically deleted when you uninstall PayCount.
+
+What happens to your data depends on your device settings and backup services:
+• If iCloud Backup is disabled: Your PayCount data may remain on your device in app-specific storage and may be recoverable if the app is reinstalled.
+• If iCloud Backup is enabled: Your data may be retained in iCloud backups, which will restore when you reinstall the app.
+• If you delete the app and clear app data: Your expense records will be permanently deleted from your device.
+
+PayCount cannot recover or retrieve data after uninstallation or deletion.
+
+You are responsible for creating backups or exporting your expense data before uninstalling the application if you wish to preserve your records.
+
+By using PayCount, you acknowledge that you have read and agree to these Terms of Service.
