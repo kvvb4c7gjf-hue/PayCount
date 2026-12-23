@@ -1,7 +1,7 @@
-# PAYCOUNT — PRIVACY POLICY
+# PayCount Privacy Policy
 
-**Effective Date:** November 29, 2026  
-**Last Updated:** November 29, 2026
+Effective Date: December 23, 2026
+Last Updated: December 23, 2026
 
 ## 1. Introduction
 
@@ -9,11 +9,13 @@ Welcome to PayCount ("the App", "we", "our", or "us").
 
 PayCount is a personal expense-tracking application designed to help users record, organize, and monitor their daily expenses while maintaining control over their personal financial information.
 
+Your PayCount data stays on your device. Expense records and app settings are stored locally and are not uploaded to our servers. If you choose to export data or use device backup services, those services handle the exported or backed-up copy under their own terms and privacy policies.
+
 Your privacy is important to us. PayCount follows a privacy-first approach, designed to minimize the collection and processing of personal information.
 
 This Privacy Policy explains what information is processed when you use PayCount, how it is handled, where it is stored, and what rights you have regarding your information.
 
-PayCount does not require users to create an account. All expense information is stored locally on the user's device. We do not operate our own servers or databases to collect or store users' personal expense records.
+PayCount does not require users to create an account. We do not operate our own servers or databases to collect or store users' personal expense records.
 
 By using PayCount, you acknowledge that you have read this Privacy Policy.
 
@@ -23,17 +25,16 @@ PayCount is designed to minimize the collection of personal information.
 
 We do not require registration, account creation, or submission of personal identification information to use the App.
 
-### 2.1 Manually Entered Expense Information
+## 2.1 Manually Entered Expense Information
 
 When using PayCount, you may manually enter information such as:
-
-- Expense amounts.
-- Transaction dates and times.
-- Merchant names.
-- Expense categories.
-- Transaction descriptions or notes.
-- Currency information.
-- Other information related to your personal spending.
+• Expense amounts.
+• Transaction dates and times.
+• Merchant names.
+• Expense categories.
+• Transaction descriptions or notes.
+• Currency information.
+• Other information related to your personal spending.
 
 This information is processed by the App to provide expense-tracking functionality.
 
@@ -41,19 +42,18 @@ All manually entered expense information is stored locally on your device.
 
 We do not upload or store your personal expense records on our own servers.
 
-### 2.2 Automatic Expense Tracking Through Apple Shortcuts
+## 2.2 Automatic Expense Tracking Through Apple Shortcuts
 
 PayCount supports automatic expense tracking through Apple's Shortcuts application.
 
 Users may configure Apple Shortcuts automations to transfer supported transaction information, including information related to Apple Pay transactions, to PayCount.
 
 When a configured Shortcut is executed, the information passed to PayCount may include:
-
-- Transaction amount.
-- Merchant name.
-- Transaction date and time.
-- Currency.
-- Other transaction-related information made available through the Shortcut.
+• Transaction amount.
+• Merchant name.
+• Transaction date and time.
+• Currency.
+• Other transaction-related information made available through the Shortcut.
 
 PayCount processes the information received from the Shortcut to create or organize expense records within the App.
 
@@ -69,11 +69,101 @@ Apple Shortcuts and Apple Pay are technologies provided by Apple Inc. Their avai
 
 PayCount is an independent application and is not affiliated with, sponsored by, or endorsed by Apple Inc.
 
-### 2.3 Information Provided Through Direct Communication
+## 2.3 Information Provided Through Direct Communication
 
 If you voluntarily contact us by email, we may process your email address and the information contained in your message.
 
 This information is used solely to respond to your inquiry, provide support, or address your request.
+
+## 2.4 In-App Health Notices
+
+PayCount can display optional in-app health notices based on your spending patterns.
+
+These notifications are triggered locally on your device when:
+• Your monthly spending exceeds your set monthly expense limit.
+• Your spending patterns indicate opportunities for mindful budgeting.
+
+Health notices:
+• Are generated entirely on your device using your locally stored data.
+• Help you become aware of your spending trends.
+• Can be enabled or disabled at any time in Settings.
+• Are not sent to our servers.
+• Are not shared with third parties.
+• Do not involve external analytics or tracking.
+
+Health notices are provided as informational tools to support personal financial awareness and should not be interpreted as professional financial, investment, or health advice.
+
+## 2.5 Monthly Expense Limit and Budget Tracking
+
+PayCount allows you to set an optional monthly expense limit to help you monitor your spending against a personal budget.
+
+Your monthly expense limit:
+• Is stored locally on your device.
+• Is used to generate alerts and visual indicators when you approach or exceed your limit.
+• Is used to trigger health notice notifications when enabled.
+• Is never transmitted to our servers.
+• Remains completely private to you.
+• Can be changed, increased, decreased, or removed at any time in Settings.
+
+Monthly limit tracking is provided solely as a personal budgeting tool. Your limit is not shared with third parties or used for any other purpose.
+
+## 2.6 Savings Goals
+
+PayCount allows you to create and track personal savings goals to help you plan your financial future.
+
+When you create a savings goal, you provide:
+• Goal name or description (e.g., "Emergency Fund", "Vacation").
+• Target amount (the total you want to save).
+• Target date or timeframe (by when you want to reach your goal).
+
+PayCount uses this information to:
+• Calculate the monthly savings required to reach your goal.
+• Track your progress based on your actual monthly savings.
+• Display goal details and progress updates within the app.
+
+Savings goals:
+• Are stored entirely on your device.
+• Use your locally stored expense data to calculate monthly requirements.
+• Are not uploaded to our servers.
+• Are not shared with third parties.
+• Can be edited, updated, or deleted at any time within the app.
+
+Savings goal calculations are based on your spending patterns and are provided as informational tools for personal financial planning.
+
+## 2.7 PIN Protection and Encryption
+
+PayCount offers optional PIN code protection to restrict access to the application and your expense data.
+
+Your PIN code:
+• Is stored securely on your device using iOS's secure local storage mechanisms.
+• Is never transmitted to our servers.
+• Is never shared with third parties.
+• Cannot be recovered by us if you forget it. If you forget your PIN, you will need to uninstall and reinstall the application to reset it.
+• Your expense data remains inaccessible if you forget your PIN.
+
+Enabling PIN protection:
+• Adds a security layer for your locally stored expense information.
+• Requires you to enter your PIN each time you launch the app.
+• Provides additional privacy beyond your device's standard security.
+
+The strength and security of PIN protection depend on:
+• Your device's security features.
+• Your protection of the PIN code (do not share it with others).
+• Your device's overall security settings.
+
+## 2.8 Currency Selection and Support
+
+PayCount supports multiple currencies to accommodate international users.
+
+When recording expenses, you may select your preferred currency. Your currency preference:
+• Is stored locally on your device in your app settings.
+• Is used to format and display all amounts in the app.
+• Remains private and is not shared with third parties.
+• Can be changed at any time in Settings.
+
+Supported currencies include common international options such as USD, EUR, GBP, JPY, and others. For the complete list, see Settings > Currency in the app.
+
+Your currency preference does not affect how your data is stored or processed—it is used solely for display formatting.
 
 ## 3. Data Storage and Processing
 
@@ -84,12 +174,11 @@ All personal expense information is stored locally on the device where the App i
 We do not operate our own servers or databases for collecting, transmitting, or storing users' expense records.
 
 In particular:
-
-- We do not upload your expense history to our servers.
-- We cannot remotely access your recorded expenses.
-- We do not maintain centralized copies of your personal financial records.
-- We do not sell, rent, or share your expense information.
-- We do not use your expense information for advertising or profiling.
+• We do not upload your expense history to our servers.
+• We cannot remotely access your recorded expenses.
+• We do not maintain centralized copies of your personal financial records.
+• We do not sell, rent, or share your expense information.
+• We do not use your expense information for advertising or profiling.
 
 Your expense information remains under your control through the App and your device.
 
@@ -102,12 +191,11 @@ PayCount does not use third-party analytics services, advertising networks, or t
 We do not intentionally collect usage analytics or behavioral tracking information through the App.
 
 We do not:
-
-- Track users across other applications or websites.
-- Use advertising identifiers to profile users.
-- Sell personal information to advertisers.
-- Display personalized advertisements based on spending information.
-- Share expense records with marketing companies or data brokers.
+• Track users across other applications or websites.
+• Use advertising identifiers to profile users.
+• Sell personal information to advertisers.
+• Display personalized advertisements based on spending information.
+• Share expense records with marketing companies or data brokers.
 
 Your personal spending information is not used for advertising or marketing purposes.
 
@@ -116,14 +204,13 @@ Your personal spending information is not used for advertising or marketing purp
 Information stored within PayCount is used exclusively to provide the App's functionality.
 
 This includes:
-
-- Recording and organizing daily expenses.
-- Categorizing transactions.
-- Displaying expense history.
-- Calculating spending totals.
-- Generating spending summaries and statistics.
-- Supporting automatic expense tracking through Apple Shortcuts.
-- Allowing users to review their personal spending activity.
+• Recording and organizing daily expenses.
+• Categorizing transactions.
+• Displaying expense history.
+• Calculating spending totals.
+• Generating spending summaries and statistics.
+• Supporting automatic expense tracking through Apple Shortcuts.
+• Allowing users to review their personal spending activity.
 
 PayCount does not provide financial advice, investment recommendations, banking services, or personalized financial guidance.
 
@@ -143,10 +230,10 @@ Such processing is governed by Apple's own terms and privacy policies.
 
 For more information, please review:
 
-**Apple Privacy Policy:**  
+Apple Privacy Policy:
 https://www.apple.com/legal/privacy/
 
-**Apple Shortcuts User Guide:**  
+Apple Shortcuts User Guide:
 https://support.apple.com/guide/shortcuts/welcome/ios
 
 ## 7. Data Security
@@ -156,11 +243,10 @@ PayCount is designed to minimize the exposure of personal financial information 
 The security of locally stored information also depends on the security features and settings of your device.
 
 We recommend that users:
-
-- Keep their operating system updated.
-- Use a secure device passcode.
-- Enable available device security features.
-- Protect access to their devices.
+• Keep their operating system updated.
+• Use a secure device passcode.
+• Enable available device security features.
+• Protect access to their devices.
 
 Although we take a privacy-conscious approach to the design of PayCount, no electronic storage method or software application can guarantee absolute security.
 
@@ -176,27 +262,35 @@ Uninstalling the App may remove locally stored information, depending on your de
 
 If you contact us by email, we may retain your correspondence for as long as reasonably necessary to respond to your inquiry or comply with applicable legal obligations.
 
-## 9. Children's Privacy
+## 9. Children's Privacy and Age Requirements
 
-PayCount is not specifically designed for children.
+PayCount is intended for users aged 18 and older.
 
-We do not knowingly collect personal information from children through the core functionality of the App.
+Minimum Age:
+• If you are under 18 years old, you should not use PayCount.
+• Using PayCount requires being of legal age to manage personal finances in your jurisdiction.
 
-If you believe that a child has provided personal information to us through direct communication, please contact us so that we can review the matter.
+For Parents and Guardians:
+• If you believe your child (anyone under 18) has used PayCount or provided personal information through the app, please contact us immediately at PitAppDev@proton.me.
+• We take children's privacy seriously and will work with you to review and address any concerns.
+
+We do not knowingly collect personal information from anyone under 18 through PayCount. If we become aware that someone under 18 has used the app, we will take appropriate steps to delete their information and discontinue service.
+
+For more information about children's privacy online, visit:
+https://www.ftc.gov/business/privacy-security/children's-online-privacy
 
 ## 10. Your Privacy Rights
 
 Depending on your country or region of residence, you may have certain rights regarding your personal information.
 
 These rights may include:
-
-- The right to access personal information.
-- The right to request correction of inaccurate information.
-- The right to request deletion of personal information.
-- The right to restrict certain types of processing.
-- The right to object to certain types of processing.
-- The right to data portability.
-- The right to lodge a complaint with a relevant data protection authority.
+• The right to access personal information.
+• The right to request correction of inaccurate information.
+• The right to request deletion of personal information.
+• The right to restrict certain types of processing.
+• The right to object to certain types of processing.
+• The right to data portability.
+• The right to lodge a complaint with a relevant data protection authority.
 
 Since your expense records are stored locally on your device and are not accessible to us, you generally exercise control over those records directly through PayCount and your device.
 
@@ -213,11 +307,10 @@ We do not require user accounts, do not use analytics or advertising tracking se
 Where we process personal information, such as when responding to an email inquiry, we do so for legitimate purposes and in accordance with applicable data protection laws.
 
 Depending on the circumstances, the legal basis for processing may include:
-
-- Your consent.
-- Taking steps at your request.
-- Our legitimate interests, where these do not override your rights and interests.
-- Compliance with applicable legal obligations.
+• Your consent.
+• Taking steps at your request.
+• Our legitimate interests, where these do not override your rights and interests.
+• Compliance with applicable legal obligations.
 
 You may exercise your applicable privacy rights by contacting us.
 
@@ -225,7 +318,7 @@ You also have the right to lodge a complaint with your relevant data protection 
 
 For users in Lithuania, the relevant supervisory authority is:
 
-**State Data Protection Inspectorate (Valstybinė duomenų apsaugos inspekcija)**
+State Data Protection Inspectorate (Valstybinė duomenų apsaugos inspekcija)
 
 Website: https://vdai.lrv.lt/
 
@@ -237,7 +330,88 @@ Since expense information is stored locally on the user's device, we do not perf
 
 If you independently use third-party device backup or other services, information handled by those services may be processed in different countries under the providers' respective terms and privacy policies.
 
-## 13. Changes to This Privacy Policy
+## 13. Permissions and Hardware Access
+
+PayCount is designed to request minimal iOS permissions. Here's what PayCount accesses and what it does not access:
+
+Permissions PayCount Uses:
+
+1. File Sharing
+   • Purpose: Required to export your expense data
+   • How: When you export data, PayCount uses iOS's Share Sheet to share your data
+   • Your Control: You choose where to send the exported file (email, iCloud Drive, etc.)
+
+2. Network Access
+   • Purpose: Required for Apple Shortcuts integration and to fetch updated policy documents
+   • How: Used to communicate with Apple's Shortcuts app and to download new versions of our Privacy Policy and Terms of Service
+   • Your Control: Manage network access in iOS Settings > PayCount
+
+Permissions PayCount Does NOT Use:
+
+PayCount does not request or access:
+• Your location or GPS data
+• Your contacts or contact information
+• Your photos or media library
+• Your calendar or events
+• Your health or fitness data
+• Your biometric data (Face ID, Touch ID identifiers)
+• Your device identifiers beyond app-specific data
+• Your browsing history or websites visited
+• Other installed apps or app data
+
+You can verify PayCount's actual permissions by going to:
+iOS Settings > Privacy > [Permission Category] and checking for PayCount
+
+For more details about iOS permissions, visit:
+https://support.apple.com/en-us/HT210581
+
+## 14. Device Backups and iCloud Restoration
+
+If you enable iCloud Backup on your iOS device, PayCount data may be included in your backups.
+
+What Gets Backed Up:
+
+If iCloud Backup is enabled, the following PayCount information is backed up:
+• Your expense records and transaction history
+• Your app settings (currency, monthly limit, etc.)
+• Your PIN code (if PIN protection is enabled)
+• Your savings goals (if any exist)
+• Other app data stored locally on your device
+
+Automatic Restoration:
+
+When you:
+• Install PayCount on a new device
+• Restore from an iCloud backup
+• Sign into the same Apple ID with iCloud Backup enabled
+
+...your PayCount data will automatically restore, including:
+• All expense records
+• Your PIN code (if set)
+• All app settings and preferences
+• Any savings goals you created
+
+Backup Security:
+
+The security of your iCloud backups depends on:
+• Your Apple ID and iCloud account security
+• Your iCloud account password strength
+• Two-factor authentication (if enabled on your account)
+• Your device security settings
+
+PayCount does not independently manage or encrypt your iCloud backups—this is handled entirely by Apple's backup system under their security practices and privacy policies.
+
+Your Control:
+
+You can disable PayCount backups by:
+1. Opening iOS Settings
+2. Going to [Your Name] > iCloud
+3. Scrolling down to find PayCount
+4. Toggling OFF the iCloud Backup for PayCount
+
+If you disable iCloud Backup for PayCount, your app data will not be included in future backups, but existing backup copies may still contain it.
+
+## 15. Changes to This Privacy Policy
 
 We may update this Privacy Policy from time to time to reflect changes in the App, applicable legislation, or our data-handling practices.
 
@@ -245,14 +419,12 @@ Any updated version will be published with a revised effective date.
 
 We encourage users to review this Privacy Policy periodically.
 
-## 14. Contact Information
+## 16. Contact Information
 
 If you have any questions, concerns, or requests regarding this Privacy Policy or the handling of personal information, please contact us:
 
-**Application:** PayCount  
-**Developer / Company:** [PitApp]  
-**Email:** [PitAppDev@proton.me]  
-
----
+Application: PayCount
+Developer: PitApp
+Email: PitAppDev@proton.me
 
 By using PayCount, you acknowledge that you have read and understood this Privacy Policy.
